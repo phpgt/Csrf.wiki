@@ -4,15 +4,4 @@ This library handles CSRF protection automatically for you — including generat
 
 This repository is a core module of the [PHP.Gt WebEngine][webengine], but can be used in any PHP 7+ project.
 
-Resources
-=========
-
-* [[Introduction to CSRF]]
-* [[Installation notes]]
-* [[Usage]]
-* [[Tutorials]]
-* [[API reference]]
-* [[Help and advice]]
-* [[Contribution guide]]
-
 [webengine]: https://github.com/phpgt/webengine
